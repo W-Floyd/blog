@@ -11,6 +11,7 @@ categories: [
 tags: [
     "LLM"
 ]
+series: ["Notes on LLMs"]
 ---
 
 Some notes on how I've found the most use out of LLMs.

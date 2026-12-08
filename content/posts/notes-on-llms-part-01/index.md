@@ -27,6 +27,7 @@ tags: [
     "libcamera",
     "DOOM"
 ]
+series: ["Notes on LLMs"]
 ---
 
 I had written a draft of an anti-LLM post some months ago, and ended up not posting it.
